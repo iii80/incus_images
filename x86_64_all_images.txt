@@ -102,3 +102,5 @@ fedora_45_45_x86_64_default.zip
 fedora_45_45_x86_64_cloud.zip
 opensuse_16.1_16.1_x86_64_default.zip
 opensuse_16.1_16.1_x86_64_cloud.zip
+alpine_3.25_3.25_x86_64_default.zip
+alpine_3.25_3.25_x86_64_cloud.zip
